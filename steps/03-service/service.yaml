@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ___
+metadata:
+  name: hello
+spec:
+  type: ClusterIP
+  selector:
+    app: ___
+  ports:
+    - port: 80
+      targetPort: ___

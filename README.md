@@ -30,7 +30,7 @@ Each step directory has manifests with `___` blanks and a README with commands a
 |---|---|---|
 | 01-pod | Pod | scaffolded |
 | 02-deployment | Deployment, ReplicaSet, self-healing | done |
-| 03-service | Service, Ingress | todo |
+| 03-service | Service, Ingress | scaffolded |
 | 04-config | ConfigMap, Secret | todo |
 | 05-database | StatefulSet, PersistentVolumeClaim | todo |
 | 06-rollout | Rolling update, rollback | todo |
