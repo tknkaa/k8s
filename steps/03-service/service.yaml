@@ -1,11 +1,11 @@
 apiVersion: v1
-kind: ___
+kind: Service
 metadata:
   name: hello
 spec:
   type: ClusterIP
   selector:
-    app: ___
+    app: hello
   ports:
     - port: 80
-      targetPort: ___
+      targetPort: 8000
